@@ -1,0 +1,6 @@
+/vendor/
+/.env
+/public/uploads/attendance/*
+!/public/uploads/attendance/.gitkeep
+/storage/logs/*
+!/storage/logs/.gitkeep
