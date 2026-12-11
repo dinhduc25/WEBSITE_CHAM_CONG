@@ -1,0 +1,105 @@
+SMART_ATTENDANCE/
+├── app/
+│   ├── Core/
+│   │   ├── Application.php
+│   │   ├── Router.php
+│   │   ├── Controller.php
+│   │   ├── Model.php
+│   │   ├── Database.php
+│   │   ├── Request.php
+│   │   ├── Response.php
+│   │   ├── Session.php
+│   │   └── Validator.php
+│   ├── Models/
+│   │   ├── Company.php
+│   │   ├── Branch.php
+│   │   ├── User.php
+│   │   ├── Role.php
+│   │   ├── Permission.php
+│   │   ├── Employee.php
+│   │   ├── Department.php
+│   │   ├── Position.php
+│   │   ├── EmployeeHistory.php
+│   │   ├── Shift.php
+│   │   ├── WorkSchedule.php
+│   │   ├── Attendance.php
+│   │   ├── AttendanceEvent.php
+│   │   ├── AttendanceCorrectionRequest.php
+│   │   ├── ScheduleChangeRequest.php
+│   │   ├── LeaveRequest.php
+│   │   ├── OvertimeRequest.php
+│   │   ├── Payroll.php
+│   │   ├── PayrollPolicy.php
+│   │   ├── Bonus.php
+│   │   ├── Penalty.php
+│   │   ├── Notification.php
+│   │   └── AuditLog.php
+│   ├── Controllers/
+│   │   ├── AuthController.php
+│   │   ├── SuperAdminController.php
+│   │   ├── DashboardController.php
+│   │   ├── CompanyController.php
+│   │   ├── BranchController.php
+│   │   ├── EmployeeController.php
+│   │   ├── DepartmentController.php
+│   │   ├── PositionController.php
+│   │   ├── RoleController.php
+│   │   ├── ShiftController.php
+│   │   ├── WorkScheduleController.php
+│   │   ├── AttendanceController.php
+│   │   ├── AttendanceCorrectionController.php
+│   │   ├── ScheduleChangeController.php
+│   │   ├── LeaveController.php
+│   │   ├── OvertimeController.php
+│   │   ├── PayrollController.php
+│   │   ├── PayrollPolicyController.php
+│   │   ├── ReportController.php
+│   │   └── NotificationController.php
+│   ├── Services/
+│   │   ├── AttendanceService.php
+│   │   ├── GPSService.php
+│   │   ├── ImageService.php
+│   │   ├── ScheduleService.php
+│   │   ├── PayrollService.php
+│   │   └── AuditService.php
+│   ├── Middleware/
+│   │   ├── AuthMiddleware.php
+│   │   ├── TenantMiddleware.php
+│   │   ├── RoleMiddleware.php
+│   │   ├── PermissionMiddleware.php
+│   │   └── CsrfMiddleware.php
+│   └── Views/
+│       ├── layouts/
+│       ├── auth/
+│       ├── super_admin/
+│       ├── admin/
+│       ├── hr/
+│       ├── employee/
+│       ├── companies/
+│       ├── branches/
+│       ├── employees/
+│       ├── schedules/
+│       ├── attendance/
+│       ├── corrections/
+│       ├── leaves/
+│       ├── overtime/
+│       ├── payroll/
+│       ├── reports/
+│       └── notifications/
+├── config/
+├── database/
+│   ├── migrations/
+│   └── seeders/
+├── public/
+│   ├── assets/css/
+│   ├── assets/js/
+│   ├── assets/images/
+│   └── index.php
+├── routes/
+│   └── web.php
+├── storage/
+│   ├── logs/
+│   └── private_uploads/attendance/
+├── .env.example
+├── composer.json
+└── README.md
