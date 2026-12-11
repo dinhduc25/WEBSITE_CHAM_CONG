@@ -3,7 +3,6 @@ declare(strict_types=1);
 namespace App\Core;
 
 use PDO;
-use PDOException;
 
 final class Database
 {
@@ -25,5 +24,26 @@ final class Database
             ]);
         }
         return self::$connection;
+    }
+
+    public static function transaction(callable $callback): mixed
+    {
+        $pdo = self::connection();
+        $startedHere = !$pdo->inTransaction();
+        if ($startedHere) {
+            $pdo->beginTransaction();
+        }
+        try {
+            $result = $callback($pdo);
+            if ($startedHere) {
+                $pdo->commit();
+            }
+            return $result;
+        } catch (\Throwable $e) {
+            if ($startedHere && $pdo->inTransaction()) {
+                $pdo->rollBack();
+            }
+            throw $e;
+        }
     }
 }
